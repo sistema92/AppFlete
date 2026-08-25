@@ -106,7 +106,8 @@ export default function AppUnified() {
 
       await axios.post(`${API_URL}/messages`, {
         moving_id: selectedMoving.id,
-        message: newMessage
+        message: newMessage,
+        sender_type: "user"
       }, {
         headers: { Authorization: `Bearer ${token}` },
       });
